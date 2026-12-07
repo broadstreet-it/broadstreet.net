@@ -48,7 +48,7 @@
 /node/133 /portfolio/thompson-rental-services/ 301
 /node/408 /portfolio/ 301
 /node/399 /portfolio/big-red-barn-retreat/ 301
-/node/407 /portfolio/rock-bottom-pond/ 301
+/node/407 /portfolio/ 301
 /node/403 /portfolio/handy-man-purpose-llc/ 301
 /node/406 /portfolio/browns-oil-lube/ 301
 /node/404 /portfolio/stars-campus-solutions/ 301
@@ -308,7 +308,7 @@
 /node/133/ /portfolio/thompson-rental-services/ 301
 /node/408/ /portfolio/ 301
 /node/399/ /portfolio/big-red-barn-retreat/ 301
-/node/407/ /portfolio/rock-bottom-pond/ 301
+/node/407/ /portfolio/ 301
 /node/403/ /portfolio/handy-man-purpose-llc/ 301
 /node/406/ /portfolio/browns-oil-lube/ 301
 /node/404/ /portfolio/stars-campus-solutions/ 301
@@ -493,3 +493,6 @@
 # Ranking reports service retired
 /services/reporting /services/get-found/ 301
 /services/reporting/ /services/get-found/ 301
+# Rock Bottom Pond removed from the portfolio
+/portfolio/rock-bottom-pond /portfolio/ 301
+/portfolio/rock-bottom-pond/ /portfolio/ 301

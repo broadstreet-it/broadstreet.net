@@ -409,35 +409,6 @@ export const PORTFOLIO = [
     ]
   },
   {
-    "slug": "rock-bottom-pond",
-    "name": "Rock Bottom Pond",
-    "description": "Explore Broadstreet’s work with Rock Bottom Pond: website design, online presence, and a partnership built around the client’s business.",
-    "url": "https://www.rockbottompond.com/",
-    "image": {
-      "src": "/assets/media/portfolio/rock-bottom-pond.webp",
-      "width": 1400,
-      "height": 1013
-    },
-    "services": [
-      [
-        "Website design",
-        "/services/mobile-friendly-website-design-development/"
-      ],
-      [
-        "SEO",
-        "/services/search-engine-optimization-seo/"
-      ],
-      [
-        "Social media",
-        "/services/social-media-marketing/"
-      ],
-      [
-        "Logo & branding",
-        "/services/logo-design/"
-      ]
-    ]
-  },
-  {
     "slug": "stars-campus-solutions",
     "name": "STARS Campus Solutions",
     "description": "Explore Broadstreet’s work with STARS Campus Solutions: website design, online presence, and a partnership built around the client’s business.",
