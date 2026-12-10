@@ -258,7 +258,7 @@ export default function Blog5TipsSucceedingGoogleAdwords() {
         We offer free consultations to help determine which internet marketing
         solutions are right for your business and your goals. <br />
         <br />
-        <Link className="button" to="/contact/">
+        <Link className="button" to="/contact/#consultation-form">
           Schedule A Free Consultation
         </Link>
       </div>

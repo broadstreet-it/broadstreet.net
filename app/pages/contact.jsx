@@ -20,9 +20,10 @@ export default function Contact() {
         title={<>Let’s talk about <span className="c-yellow">your business</span></>}
         lede="Tell us about your business, your customers and what you want to achieve. The consultation is free, and you’ll talk to the people who would do the work."
         actions={false}
+        compact
       />
 
-      <section className="section">
+      <section className="section contact-section">
         <div className="wrap contact-layout">
           <div className="contact-cards">
             <a className="contact-card" href="tel:+18035750564" style={{ "--cc": "var(--g-red)" }}>
@@ -43,7 +44,8 @@ export default function Contact() {
             </div>
           </div>
 
-          <div className="form-card">
+          {/* "Free consultation" buttons across the site link here: /contact/#consultation-form */}
+          <div className="form-card" id="consultation-form">
             <h2>Request a free consultation</h2>
             <iframe
               className="contact-embed"
@@ -51,10 +53,11 @@ export default function Contact() {
               title="Broadstreet consultation request form"
               loading="lazy"
             ></iframe>
-            <p className="form-note">
+            {/* A div, not a <p>: EmailChooser renders a <dialog>, which can't sit inside a paragraph. */}
+            <div className="form-note">
               If the form doesn’t load, <EmailChooser email="support@sliker.com">email support@sliker.com</EmailChooser> or
               call us directly.
-            </p>
+            </div>
           </div>
         </div>
       </section>

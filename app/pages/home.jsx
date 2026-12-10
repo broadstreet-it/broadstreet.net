@@ -63,7 +63,7 @@ export default function Home() {
             handles all of it, so you can get back to running your business.
           </p>
           <div className="actions">
-            <Link className="button" to="/contact/">Get a free consultation</Link>
+            <Link className="button" to="/contact/#consultation-form">Get a free consultation</Link>
             <Link className="button secondary" to="/services/">See our services</Link>
           </div>
         </div>

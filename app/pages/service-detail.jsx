@@ -59,7 +59,7 @@ export default function ServiceDetail() {
             <span className="label" style={{ "--lc": "var(--g-yellow)" }}>Free consultation</span>
             <h3>Is {s.name.toLowerCase()} right for you?</h3>
             <p>Tell us about your business. We’ll tell you plainly whether this will help and what it would take.</p>
-            <Link to="/contact/">Book a free consultation →</Link>
+            <Link to="/contact/#consultation-form">Book a free consultation →</Link>
             <a href="tel:+18035750564">Call (803) 575-0564 →</a>
           </aside>
         </div>

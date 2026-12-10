@@ -82,7 +82,7 @@ export default function PortfolioBigRedBarnRetreat() {
                               <br />
                               <br />
                               <br />
-                              <Link className="custombutton" to="/contact/">
+                              <Link className="custombutton" to="/contact/#consultation-form">
                                 Schedule a Free Consultation
                               </Link>
                             </div>

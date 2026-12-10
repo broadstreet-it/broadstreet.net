@@ -48,7 +48,7 @@ export function CallToAction() {
             show you where you can grow.
           </p>
           <div className="actions">
-            <Link className="button btn-yellow" to="/contact/">
+            <Link className="button btn-yellow" to="/contact/#consultation-form">
               Book a free consultation
             </Link>
             <a className="button secondary" href="tel:+18035750564">
@@ -147,7 +147,7 @@ export default function Footer() {
       </footer>
       <div className="callbar">
         <a href="tel:+18035750564">Call now</a>
-        <Link to="/contact/">Free consult</Link>
+        <Link to="/contact/#consultation-form">Free consult</Link>
       </div>
     </>
   );

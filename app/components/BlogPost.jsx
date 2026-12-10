@@ -75,7 +75,7 @@ export default function BlogPost({ slug, html, children }) {
           <p className="eyebrow">Let’s move forward</p>
           <h2>What’s next for your business?</h2>
           <p>Start with a conversation about your goals, your customers, and where you want to grow.</p>
-          <Link className="button" to="/contact/">Get a free consultation</Link>
+          <Link className="button" to="/contact/#consultation-form">Get a free consultation</Link>
           <a href="tel:+18035750564">(803) 575-0564</a>
           <Link to="/portfolio/">Explore our work</Link>
         </aside>

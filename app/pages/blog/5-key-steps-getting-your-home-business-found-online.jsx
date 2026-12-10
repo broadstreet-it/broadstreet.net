@@ -239,7 +239,7 @@ export default function Blog5KeyStepsGettingYourHomeBusinessFoundOnline() {
       <h3>
         <strong>
           If you would like to improve your business's online presence, please{" "}
-          <Link to="/contact/">
+          <Link to="/contact/#consultation-form">
             schedule a free consultation with us today!
           </Link>
         </strong>

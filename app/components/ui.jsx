@@ -5,9 +5,10 @@ import { ITEM_LINKS } from "../data/servicePaths";
 // Shared building blocks for the redesigned pages.
 
 /** Inner page hero. crumbs: [{name, to}] after Home; the last one is the current page (no link). */
-export function PageHero({ crumbs = [], label, title, lede, actions, jump }) {
+/** `compact` shrinks the hero, for pages where the content below should be visible right away. */
+export function PageHero({ crumbs = [], label, title, lede, actions, jump, compact }) {
   return (
-    <section className="page-hero">
+    <section className={`page-hero${compact ? " compact" : ""}`}>
       <div className="wrap">
         <ol className="breadcrumbs" aria-label="Breadcrumb">
           <li><Link to="/">Home</Link></li>
@@ -26,7 +27,7 @@ export function PageHero({ crumbs = [], label, title, lede, actions, jump }) {
           <div className="actions">
             {actions || (
               <>
-                <Link className="button btn-yellow" to="/contact/">Get a free consultation</Link>
+                <Link className="button btn-yellow" to="/contact/#consultation-form">Get a free consultation</Link>
                 <a className="button secondary" href="tel:+18035750564">Call (803) 575-0564</a>
               </>
             )}
@@ -84,7 +85,7 @@ export function Blocks({ items }) {
             </div>
           </article>
         ))}
-      </div>
+      </div>
     </>
   );
 }
@@ -117,7 +118,7 @@ export function Faq({ items }) {
             <p>{a}</p>
           </details>
         ))}
-      </div>
+      </div>
     </>
   );
 }
